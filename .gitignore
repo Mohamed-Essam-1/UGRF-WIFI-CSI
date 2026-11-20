@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+
+# Environment variables
+.env
+
+# Raw datasets
+*.npy
+
+# Temporary files
+*.tmp
+*.log
+
+# Old experimental data
+/old1m/
+
+# Windows system files
+Thumbs.db
+.DS_Store
